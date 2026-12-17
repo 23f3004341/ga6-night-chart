@@ -1,770 +1,136 @@
 2026-12-17 14:52:59 [actions] polling /night-chart-status every 30s for 90s (standby while AWS is live)
 2026-12-17 14:52:59 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 14:56:21 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 14:56:21 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 14:56:23 no chart open
-2026-12-17 14:56:54 no chart open
-2026-12-17 14:57:24 no chart open
-2026-12-17 14:57:55 no chart open
-2026-12-17 14:58:26 no chart open
-2026-12-17 14:58:56 no chart open
-2026-12-17 14:59:27 no chart open
-2026-12-17 14:59:58 no chart open
-2026-12-17 15:00:29 no chart open
-2026-12-17 15:00:59 no chart open
-2026-12-17 15:01:30 no chart open
-2026-12-17 15:02:01 no chart open
-2026-12-17 15:02:31 no chart open
-2026-12-17 15:03:02 no chart open
-2026-12-17 15:03:33 no chart open
-2026-12-17 15:04:05 no chart open
-2026-12-17 15:04:36 no chart open
-2026-12-17 15:05:06 no chart open
-2026-12-17 15:05:37 no chart open
-2026-12-17 15:06:08 no chart open
-2026-12-17 15:06:38 no chart open
-2026-12-17 15:07:09 no chart open
-2026-12-17 15:07:40 no chart open
-2026-12-17 15:08:11 no chart open
-2026-12-17 15:08:41 no chart open
-2026-12-17 15:09:12 no chart open
-2026-12-17 15:09:43 no chart open
-2026-12-17 15:10:14 no chart open
-2026-12-17 15:10:44 no chart open
-2026-12-17 15:11:15 no chart open
-2026-12-17 15:11:47 no chart open
-2026-12-17 15:12:18 no chart open
-2026-12-17 15:12:49 no chart open
-2026-12-17 15:13:19 no chart open
-2026-12-17 15:13:50 no chart open
-2026-12-17 15:14:21 no chart open
-2026-12-17 15:14:51 no chart open
-2026-12-17 15:15:22 no chart open
-2026-12-17 15:15:53 no chart open
-2026-12-17 15:16:24 no chart open
-2026-12-17 15:16:54 no chart open
-2026-12-17 15:17:25 no chart open
-2026-12-17 15:17:56 no chart open
-2026-12-17 15:18:27 no chart open
-2026-12-17 15:18:57 no chart open
-2026-12-17 15:19:29 no chart open
-2026-12-17 15:20:00 no chart open
-2026-12-17 15:20:31 no chart open
-2026-12-17 15:21:02 no chart open
-2026-12-17 15:21:36 no chart open
-2026-12-17 15:22:07 no chart open
-2026-12-17 15:22:38 no chart open
-2026-12-17 15:23:09 no chart open
-2026-12-17 15:23:39 no chart open
-2026-12-17 15:24:10 no chart open
-2026-12-17 15:24:41 no chart open
-2026-12-17 15:25:11 no chart open
-2026-12-17 15:25:42 no chart open
-2026-12-17 15:26:13 no chart open
-2026-12-17 15:26:44 no chart open
-2026-12-17 15:27:16 no chart open
-2026-12-17 15:27:46 no chart open
-2026-12-17 15:28:17 no chart open
-2026-12-17 15:28:48 no chart open
-2026-12-17 15:29:19 no chart open
-2026-12-17 15:29:49 no chart open
-2026-12-17 15:30:20 no chart open
-2026-12-17 15:30:51 no chart open
-2026-12-17 15:31:22 no chart open
-2026-12-17 15:31:52 no chart open
-2026-12-17 15:32:23 no chart open
-2026-12-17 15:32:54 no chart open
-2026-12-17 15:33:24 no chart open
-2026-12-17 15:33:55 no chart open
-2026-12-17 15:34:26 no chart open
-2026-12-17 15:34:58 no chart open
-2026-12-17 15:35:28 no chart open
-2026-12-17 15:35:59 no chart open
-2026-12-17 15:36:30 no chart open
-2026-12-17 15:37:01 no chart open
-2026-12-17 15:37:31 no chart open
-2026-12-17 15:38:02 no chart open
-2026-12-17 15:38:33 no chart open
-2026-12-17 15:39:04 no chart open
-2026-12-17 15:39:34 no chart open
-2026-12-17 15:40:05 no chart open
-2026-12-17 15:40:36 no chart open
-2026-12-17 15:41:13 no chart open
-2026-12-17 15:41:44 no chart open
-2026-12-17 15:42:14 no chart open
-2026-12-17 15:42:46 no chart open
-2026-12-17 15:43:17 no chart open
-2026-12-17 15:43:48 no chart open
-2026-12-17 15:44:19 no chart open
-2026-12-17 15:44:49 no chart open
-2026-12-17 15:45:20 no chart open
-2026-12-17 15:45:51 no chart open
-2026-12-17 15:46:21 no chart open
-2026-12-17 15:46:52 no chart open
-2026-12-17 15:47:23 no chart open
-2026-12-17 15:47:54 no chart open
-2026-12-17 15:48:24 no chart open
-2026-12-17 15:48:55 no chart open
-2026-12-17 15:49:26 no chart open
-2026-12-17 15:49:56 no chart open
-2026-12-17 15:50:28 no chart open
-2026-12-17 15:50:59 no chart open
-2026-12-17 15:51:30 no chart open
-2026-12-17 15:52:01 no chart open
-2026-12-17 15:52:31 no chart open
-2026-12-17 15:53:02 no chart open
-2026-12-17 15:53:33 no chart open
-2026-12-17 15:54:03 no chart open
-2026-12-17 15:54:34 no chart open
-2026-12-17 15:55:05 no chart open
-2026-12-17 15:55:36 no chart open
-2026-12-17 15:56:06 no chart open
-2026-12-17 15:56:37 no chart open
-2026-12-17 15:57:08 no chart open
-2026-12-17 15:57:38 no chart open
-2026-12-17 15:58:10 no chart open
-2026-12-17 15:58:41 no chart open
-2026-12-17 15:59:12 no chart open
-2026-12-17 15:59:42 no chart open
-2026-12-17 16:00:13 no chart open
-2026-12-17 16:00:44 no chart open
-2026-12-17 16:01:14 no chart open
-2026-12-17 16:01:45 no chart open
-2026-12-17 16:02:16 no chart open
-2026-12-17 16:02:47 no chart open
-2026-12-17 16:03:17 no chart open
-2026-12-17 16:03:48 no chart open
-2026-12-17 16:04:19 no chart open
-2026-12-17 16:04:50 no chart open
-2026-12-17 16:05:21 no chart open
-2026-12-17 16:05:53 no chart open
-2026-12-17 16:06:24 no chart open
-2026-12-17 16:06:55 no chart open
-2026-12-17 16:07:25 no chart open
-2026-12-17 16:07:56 no chart open
-2026-12-17 16:08:27 no chart open
-2026-12-17 16:08:57 no chart open
-2026-12-17 16:09:28 no chart open
-2026-12-17 16:09:59 no chart open
-2026-12-17 16:10:30 no chart open
-2026-12-17 16:11:00 no chart open
-2026-12-17 16:11:31 no chart open
-2026-12-17 16:12:02 no chart open
-2026-12-17 16:12:33 no chart open
-2026-12-17 16:13:03 no chart open
-2026-12-17 16:13:36 no chart open
-2026-12-17 16:14:06 no chart open
-2026-12-17 16:14:37 no chart open
-2026-12-17 16:15:08 no chart open
-2026-12-17 16:15:39 no chart open
-2026-12-17 16:16:10 no chart open
-2026-12-17 16:16:40 no chart open
-2026-12-17 16:17:11 no chart open
-2026-12-17 16:17:42 no chart open
-2026-12-17 16:18:12 no chart open
-2026-12-17 16:18:43 no chart open
-2026-12-17 16:19:14 no chart open
-2026-12-17 16:19:45 no chart open
-2026-12-17 16:20:15 no chart open
-2026-12-17 16:20:46 no chart open
-2026-12-17 16:21:18 no chart open
-2026-12-17 16:21:49 no chart open
-2026-12-17 16:22:19 no chart open
-2026-12-17 16:22:50 no chart open
-2026-12-17 16:23:21 no chart open
-2026-12-17 16:23:52 no chart open
-2026-12-17 16:24:22 no chart open
-2026-12-17 16:24:53 no chart open
-2026-12-17 16:25:24 no chart open
-2026-12-17 16:25:54 no chart open
-2026-12-17 16:26:25 no chart open
-2026-12-17 16:26:56 no chart open
-2026-12-17 16:27:26 no chart open
-2026-12-17 16:27:57 no chart open
-2026-12-17 16:28:28 no chart open
-2026-12-17 16:29:00 no chart open
-2026-12-17 16:29:31 no chart open
-2026-12-17 16:30:01 no chart open
-2026-12-17 16:30:32 no chart open
-2026-12-17 16:31:03 no chart open
-2026-12-17 16:31:33 no chart open
-2026-12-17 16:32:04 no chart open
-2026-12-17 16:32:35 no chart open
-2026-12-17 16:33:06 no chart open
-2026-12-17 16:33:36 no chart open
-2026-12-17 16:34:07 no chart open
-2026-12-17 16:34:38 no chart open
-2026-12-17 16:35:08 no chart open
-2026-12-17 16:35:39 no chart open
-2026-12-17 16:36:10 no chart open
-2026-12-17 16:36:42 no chart open
-2026-12-17 16:37:12 no chart open
-2026-12-17 16:37:43 no chart open
-2026-12-17 16:38:14 no chart open
-2026-12-17 16:38:45 no chart open
-2026-12-17 16:39:15 no chart open
-2026-12-17 16:39:46 no chart open
-2026-12-17 16:40:17 no chart open
-2026-12-17 16:40:47 no chart open
-2026-12-17 16:41:18 no chart open
-2026-12-17 16:41:49 no chart open
-2026-12-17 16:42:19 no chart open
-2026-12-17 16:42:50 no chart open
-2026-12-17 16:43:21 no chart open
-2026-12-17 16:43:52 no chart open
-2026-12-17 16:44:24 no chart open
-2026-12-17 16:44:55 no chart open
-2026-12-17 16:45:25 no chart open
-2026-12-17 16:45:56 no chart open
-2026-12-17 16:46:27 no chart open
-2026-12-17 16:46:57 no chart open
-2026-12-17 16:47:28 no chart open
-2026-12-17 16:47:59 no chart open
-2026-12-17 16:48:30 no chart open
-2026-12-17 16:49:00 no chart open
-2026-12-17 16:49:31 no chart open
-2026-12-17 16:50:02 no chart open
-2026-12-17 16:50:32 no chart open
-2026-12-17 16:51:03 no chart open
-2026-12-17 16:51:34 no chart open
-2026-12-17 16:52:06 no chart open
-2026-12-17 16:52:37 no chart open
-2026-12-17 16:53:07 no chart open
-2026-12-17 16:53:38 no chart open
-2026-12-17 16:54:09 no chart open
-2026-12-17 16:54:40 no chart open
-2026-12-17 16:55:10 no chart open
-2026-12-17 16:55:41 no chart open
-2026-12-17 16:56:12 no chart open
-2026-12-17 16:56:42 no chart open
-2026-12-17 16:57:13 no chart open
-2026-12-17 16:57:44 no chart open
-2026-12-17 16:58:14 no chart open
-2026-12-17 16:58:45 no chart open
-2026-12-17 16:59:16 no chart open
-2026-12-17 16:59:48 no chart open
-2026-12-17 17:00:19 no chart open
-2026-12-17 17:00:50 no chart open
-2026-12-17 17:01:20 no chart open
-2026-12-17 17:01:51 no chart open
-2026-12-17 17:02:22 no chart open
-2026-12-17 17:02:53 no chart open
-2026-12-17 17:03:23 no chart open
-2026-12-17 17:03:54 no chart open
-2026-12-17 17:04:25 no chart open
-2026-12-17 17:04:56 no chart open
-2026-12-17 17:05:26 no chart open
-2026-12-17 17:05:57 no chart open
-2026-12-17 17:06:28 no chart open
-2026-12-17 17:06:59 no chart open
-2026-12-17 17:07:31 no chart open
-2026-12-17 17:08:01 no chart open
-2026-12-17 17:08:32 no chart open
-2026-12-17 17:09:03 no chart open
-2026-12-17 17:09:33 no chart open
-2026-12-17 17:10:04 no chart open
-2026-12-17 17:10:35 no chart open
-2026-12-17 17:11:06 no chart open
-2026-12-17 17:11:36 no chart open
-2026-12-17 17:12:07 no chart open
-2026-12-17 17:12:38 no chart open
-2026-12-17 17:13:09 no chart open
-2026-12-17 17:13:39 no chart open
-2026-12-17 17:14:10 no chart open
-2026-12-17 17:14:41 no chart open
-2026-12-17 17:15:13 no chart open
-2026-12-17 17:15:43 no chart open
-2026-12-17 17:16:14 no chart open
-2026-12-17 17:16:45 no chart open
-2026-12-17 17:17:16 no chart open
-2026-12-17 17:17:46 no chart open
-2026-12-17 17:18:17 no chart open
-2026-12-17 17:18:48 no chart open
-2026-12-17 17:19:18 no chart open
-2026-12-17 17:19:49 no chart open
-2026-12-17 17:20:20 no chart open
-2026-12-17 17:20:51 no chart open
-2026-12-17 17:21:21 no chart open
-2026-12-17 17:21:52 no chart open
-2026-12-17 17:22:23 no chart open
-2026-12-17 17:22:55 no chart open
-2026-12-17 17:23:26 no chart open
-2026-12-17 17:23:56 no chart open
-2026-12-17 17:24:28 no chart open
-2026-12-17 17:24:58 no chart open
-2026-12-17 17:25:29 no chart open
-2026-12-17 17:26:00 no chart open
-2026-12-17 17:26:31 no chart open
-2026-12-17 17:27:01 no chart open
-2026-12-17 17:27:32 no chart open
-2026-12-17 17:28:03 no chart open
-2026-12-17 17:28:33 no chart open
-2026-12-17 17:29:04 no chart open
-2026-12-17 17:29:35 no chart open
-2026-12-17 17:30:05 no chart open
-2026-12-17 17:30:38 no chart open
-2026-12-17 17:31:08 no chart open
-2026-12-17 17:31:39 no chart open
-2026-12-17 17:32:10 no chart open
-2026-12-17 17:32:40 no chart open
-2026-12-17 17:33:11 no chart open
-2026-12-17 17:33:42 no chart open
-2026-12-17 17:34:13 no chart open
-2026-12-17 17:34:43 no chart open
-2026-12-17 17:35:14 no chart open
-2026-12-17 17:35:45 no chart open
-2026-12-17 17:36:15 no chart open
-2026-12-17 17:36:46 no chart open
-2026-12-17 17:37:17 no chart open
-2026-12-17 17:37:48 no chart open
-2026-12-17 17:38:20 no chart open
-2026-12-17 17:38:50 no chart open
-2026-12-17 17:39:21 no chart open
-2026-12-17 17:39:52 no chart open
-2026-12-17 17:40:23 no chart open
-2026-12-17 17:40:53 no chart open
-2026-12-17 17:41:24 no chart open
-2026-12-17 17:41:55 no chart open
-2026-12-17 17:42:26 no chart open
-2026-12-17 17:42:56 no chart open
-2026-12-17 17:43:27 no chart open
-2026-12-17 17:43:58 no chart open
-2026-12-17 17:44:28 no chart open
-2026-12-17 17:44:59 no chart open
-2026-12-17 17:45:30 no chart open
-2026-12-17 17:46:02 no chart open
-2026-12-17 17:46:32 no chart open
-2026-12-17 17:47:03 no chart open
-2026-12-17 17:47:34 no chart open
-2026-12-17 17:48:05 no chart open
-2026-12-17 17:48:35 no chart open
-2026-12-17 17:49:06 no chart open
-2026-12-17 17:49:37 no chart open
-2026-12-17 17:50:08 no chart open
-2026-12-17 17:50:38 no chart open
-2026-12-17 17:51:09 no chart open
-2026-12-17 17:51:40 no chart open
-2026-12-17 17:52:10 no chart open
-2026-12-17 17:52:41 no chart open
-2026-12-17 17:53:12 no chart open
-2026-12-17 17:53:44 no chart open
-2026-12-17 17:54:15 no chart open
-2026-12-17 17:54:46 no chart open
-2026-12-17 17:55:17 no chart open
-2026-12-17 17:55:47 no chart open
-2026-12-17 17:56:18 no chart open
-2026-12-17 17:56:49 no chart open
-2026-12-17 17:57:19 no chart open
-2026-12-17 17:57:50 no chart open
-2026-12-17 17:58:21 no chart open
-2026-12-17 17:58:51 no chart open
-2026-12-17 17:59:22 no chart open
-2026-12-17 17:59:53 no chart open
-2026-12-17 18:00:24 no chart open
-2026-12-17 18:00:54 no chart open
-2026-12-17 18:01:26 no chart open
-2026-12-17 18:01:57 no chart open
-2026-12-17 18:02:28 no chart open
-2026-12-17 18:02:59 no chart open
-2026-12-17 18:03:30 no chart open
-2026-12-17 18:04:01 no chart open
-2026-12-17 18:04:31 no chart open
-2026-12-17 18:05:02 no chart open
-2026-12-17 18:05:33 no chart open
-2026-12-17 18:06:04 no chart open
-2026-12-17 18:06:35 no chart open
-2026-12-17 18:07:06 no chart open
-2026-12-17 18:07:37 no chart open
-2026-12-17 18:08:08 no chart open
-2026-12-17 18:08:39 no chart open
-2026-12-17 18:09:11 no chart open
-2026-12-17 18:09:42 no chart open
-2026-12-17 18:10:13 no chart open
-2026-12-17 18:10:43 no chart open
-2026-12-17 18:11:14 no chart open
-2026-12-17 18:11:45 no chart open
-2026-12-17 18:12:16 no chart open
-2026-12-17 18:12:46 no chart open
-2026-12-17 18:13:17 no chart open
-2026-12-17 18:13:48 no chart open
-2026-12-17 18:14:19 no chart open
-2026-12-17 18:14:49 no chart open
-2026-12-17 18:15:20 no chart open
-2026-12-17 18:15:51 no chart open
-2026-12-17 18:16:22 no chart open
-2026-12-17 18:16:54 no chart open
-2026-12-17 18:17:25 no chart open
-2026-12-17 18:17:55 no chart open
-2026-12-17 18:18:26 no chart open
-2026-12-17 18:18:57 no chart open
-2026-12-17 18:19:28 no chart open
-2026-12-17 18:19:58 no chart open
-2026-12-17 18:20:29 no chart open
-2026-12-17 18:21:00 no chart open
-2026-12-17 18:21:31 no chart open
-2026-12-17 18:22:01 no chart open
-2026-12-17 18:22:32 no chart open
-2026-12-17 18:23:03 no chart open
-2026-12-17 18:23:34 no chart open
-2026-12-17 18:24:04 no chart open
-2026-12-17 18:24:36 no chart open
-2026-12-17 18:25:07 no chart open
-2026-12-17 18:25:38 no chart open
-2026-12-17 18:26:09 no chart open
-2026-12-17 18:26:39 no chart open
-2026-12-17 18:27:10 no chart open
-2026-12-17 18:27:41 no chart open
-2026-12-17 18:28:11 no chart open
-2026-12-17 18:28:42 no chart open
-2026-12-17 18:29:13 no chart open
-2026-12-17 18:29:44 no chart open
-2026-12-17 18:30:14 no chart open
-2026-12-17 18:30:45 no chart open
-2026-12-17 18:31:16 no chart open
-2026-12-17 18:31:46 no chart open
-2026-12-17 18:32:19 no chart open
-2026-12-17 18:32:50 no chart open
-2026-12-17 18:33:21 no chart open
-2026-12-17 18:33:51 no chart open
-2026-12-17 18:34:22 no chart open
-2026-12-17 18:34:53 no chart open
-2026-12-17 18:35:24 no chart open
-2026-12-17 18:35:55 no chart open
-2026-12-17 18:36:25 no chart open
-2026-12-17 18:36:56 no chart open
-2026-12-17 18:37:27 no chart open
-2026-12-17 18:37:57 no chart open
-2026-12-17 18:38:28 no chart open
-2026-12-17 18:38:59 no chart open
-2026-12-17 18:39:30 no chart open
-2026-12-17 18:40:02 no chart open
-2026-12-17 18:40:32 no chart open
-2026-12-17 18:41:03 no chart open
-2026-12-17 18:41:34 no chart open
-2026-12-17 18:42:05 no chart open
-2026-12-17 18:42:35 no chart open
-2026-12-17 18:43:06 no chart open
-2026-12-17 18:43:37 no chart open
-2026-12-17 18:44:07 no chart open
-2026-12-17 18:44:38 no chart open
-2026-12-17 18:45:09 no chart open
-2026-12-17 18:45:40 no chart open
-2026-12-17 18:46:10 no chart open
-2026-12-17 18:46:41 no chart open
-2026-12-17 18:47:12 no chart open
-2026-12-17 18:47:44 no chart open
-2026-12-17 18:48:15 no chart open
-2026-12-17 18:48:45 no chart open
-2026-12-17 18:49:16 no chart open
-2026-12-17 18:49:47 no chart open
-2026-12-17 18:50:17 no chart open
-2026-12-17 18:50:48 no chart open
-2026-12-17 18:51:19 no chart open
-2026-12-17 18:51:50 no chart open
-2026-12-17 18:52:20 no chart open
-2026-12-17 18:52:51 no chart open
-2026-12-17 18:53:22 no chart open
-2026-12-17 18:53:53 no chart open
-2026-12-17 18:54:23 no chart open
-2026-12-17 18:54:54 no chart open
-2026-12-17 18:55:26 no chart open
-2026-12-17 18:55:57 no chart open
-2026-12-17 18:56:27 no chart open
-2026-12-17 18:56:58 no chart open
-2026-12-17 18:57:29 no chart open
-2026-12-17 18:57:59 no chart open
-2026-12-17 18:58:30 no chart open
-2026-12-17 18:59:01 no chart open
-2026-12-17 18:59:32 no chart open
-2026-12-17 19:00:02 no chart open
-2026-12-17 19:00:33 no chart open
-2026-12-17 19:01:04 no chart open
-2026-12-17 19:01:35 no chart open
-2026-12-17 19:02:06 no chart open
-2026-12-17 19:02:37 no chart open
-2026-12-17 19:03:09 no chart open
-2026-12-17 19:03:40 no chart open
-2026-12-17 19:04:11 no chart open
-2026-12-17 19:04:42 no chart open
-2026-12-17 19:05:13 no chart open
-2026-12-17 19:05:44 no chart open
-2026-12-17 19:06:15 no chart open
-2026-12-17 19:06:46 no chart open
-2026-12-17 19:07:17 no chart open
-2026-12-17 19:07:48 no chart open
-2026-12-17 19:08:19 no chart open
-2026-12-17 19:08:49 no chart open
-2026-12-17 19:09:20 no chart open
-2026-12-17 19:09:51 no chart open
-2026-12-17 19:10:22 no chart open
-2026-12-17 19:10:54 no chart open
-2026-12-17 19:11:25 no chart open
-2026-12-17 19:11:56 no chart open
-2026-12-17 19:12:27 no chart open
-2026-12-17 19:12:57 no chart open
-2026-12-17 19:13:28 no chart open
-2026-12-17 19:13:59 no chart open
-2026-12-17 19:14:29 no chart open
-2026-12-17 19:15:00 no chart open
-2026-12-17 19:15:31 no chart open
-2026-12-17 19:16:02 no chart open
-2026-12-17 19:16:33 no chart open
-2026-12-17 19:17:03 no chart open
-2026-12-17 19:17:34 no chart open
-2026-12-17 19:18:05 no chart open
-2026-12-17 19:18:37 no chart open
-2026-12-17 19:19:07 no chart open
-2026-12-17 19:19:38 no chart open
-2026-12-17 19:20:09 no chart open
-2026-12-17 19:20:39 no chart open
-2026-12-17 19:21:10 no chart open
-2026-12-17 19:21:41 no chart open
-2026-12-17 19:22:12 no chart open
-2026-12-17 19:22:42 no chart open
-2026-12-17 19:23:13 no chart open
-2026-12-17 19:23:44 no chart open
-2026-12-17 19:24:14 no chart open
-2026-12-17 19:24:45 no chart open
-2026-12-17 19:25:16 no chart open
-2026-12-17 19:25:46 no chart open
-2026-12-17 19:26:18 no chart open
-2026-12-17 19:26:49 no chart open
-2026-12-17 19:27:20 no chart open
-2026-12-17 19:27:51 no chart open
-2026-12-17 19:28:21 no chart open
-2026-12-17 19:28:52 no chart open
-2026-12-17 19:29:23 no chart open
-2026-12-17 19:29:54 no chart open
-2026-12-17 19:30:24 no chart open
-2026-12-17 19:30:55 no chart open
-2026-12-17 19:31:26 no chart open
-2026-12-17 19:31:56 no chart open
-2026-12-17 19:32:27 no chart open
-2026-12-17 19:32:58 no chart open
-2026-12-17 19:33:29 no chart open
-2026-12-17 19:34:01 no chart open
-2026-12-17 19:34:31 no chart open
-2026-12-17 19:35:02 no chart open
-2026-12-17 19:35:33 no chart open
-2026-12-17 19:36:04 no chart open
-2026-12-17 19:36:35 no chart open
-2026-12-17 19:37:05 no chart open
-2026-12-17 19:37:36 no chart open
-2026-12-17 19:38:07 no chart open
-2026-12-17 19:38:38 no chart open
-2026-12-17 19:39:09 no chart open
-2026-12-17 19:39:39 no chart open
-2026-12-17 19:40:10 no chart open
-2026-12-17 19:40:41 no chart open
-2026-12-17 19:41:12 no chart open
-2026-12-17 19:41:44 no chart open
-2026-12-17 19:42:15 no chart open
-2026-12-17 19:42:45 no chart open
-2026-12-17 19:43:16 no chart open
-2026-12-17 19:43:47 no chart open
-2026-12-17 19:44:17 no chart open
-2026-12-17 19:44:48 no chart open
-2026-12-17 19:45:19 no chart open
-2026-12-17 19:45:49 no chart open
-2026-12-17 19:46:20 no chart open
-2026-12-17 19:46:51 no chart open
-2026-12-17 19:47:21 no chart open
-2026-12-17 19:47:52 no chart open
-2026-12-17 19:48:23 no chart open
-2026-12-17 19:48:54 no chart open
-2026-12-17 19:49:26 no chart open
-2026-12-17 19:49:56 no chart open
-2026-12-17 19:50:27 no chart open
-2026-12-17 19:50:58 no chart open
-2026-12-17 19:51:28 no chart open
-2026-12-17 19:51:59 no chart open
-2026-12-17 19:52:30 no chart open
-2026-12-17 19:53:01 no chart open
-2026-12-17 19:53:31 no chart open
-2026-12-17 19:54:02 no chart open
-2026-12-17 19:54:33 no chart open
-2026-12-17 19:55:03 no chart open
-2026-12-17 19:55:35 no chart open
-2026-12-17 19:56:06 no chart open
-2026-12-17 19:56:37 no chart open
-2026-12-17 19:57:09 no chart open
-2026-12-17 19:57:40 no chart open
-2026-12-17 19:58:10 no chart open
-2026-12-17 19:58:41 no chart open
-2026-12-17 19:59:12 no chart open
-2026-12-17 19:59:42 no chart open
-2026-12-17 20:00:13 no chart open
-2026-12-17 20:00:44 no chart open
-2026-12-17 20:01:15 no chart open
-2026-12-17 20:01:46 no chart open
-2026-12-17 20:02:17 no chart open
-2026-12-17 20:02:47 no chart open
-2026-12-17 20:03:18 no chart open
-2026-12-17 20:03:49 no chart open
-2026-12-17 20:04:20 no chart open
-2026-12-17 20:04:52 no chart open
-2026-12-17 20:05:23 no chart open
-2026-12-17 20:05:54 no chart open
-2026-12-17 20:06:24 no chart open
-2026-12-17 20:06:55 no chart open
-2026-12-17 20:07:26 no chart open
-2026-12-17 20:07:57 no chart open
-2026-12-17 20:08:27 no chart open
-2026-12-17 20:08:58 no chart open
-2026-12-17 20:09:29 no chart open
-2026-12-17 20:10:00 no chart open
-2026-12-17 20:10:31 no chart open
-2026-12-17 20:11:01 no chart open
-2026-12-17 20:11:32 no chart open
-2026-12-17 20:12:03 no chart open
-2026-12-17 20:12:35 no chart open
-2026-12-17 20:13:06 chart is OPEN (best so far 0, attempt 1/8)
-2026-12-17 20:13:06 EVENT [success] chart_open: Chart is OPEN — actions watcher is extracting and submitting now
-2026-12-17 20:13:40 digit images: 12; tesseract read 11, gemini read 12
-2026-12-17 20:13:40 D01: readings differ [('consensus', '99212'), ('llm', '99212'), ('tesseract', '5412')] -> 99212
-2026-12-17 20:13:40 D02: readings differ [('consensus', '34286'), ('llm', '34286'), ('tesseract', '4256')] -> 34286
-2026-12-17 20:13:40 D03: readings differ [('consensus', '25652'), ('llm', '25652'), ('tesseract', '2')] -> 25652
-2026-12-17 20:13:40 D04: readings differ [('consensus', '45187'), ('llm', '45187'), ('tesseract', '5157')] -> 45187
-2026-12-17 20:13:40 D05: readings differ [('consensus', '54423'), ('llm', '54423'), ('tesseract', '445')] -> 54423
-2026-12-17 20:13:40 D06: readings differ [('consensus', '24844'), ('llm', '24844'), ('tesseract', '24544')] -> 24844
-2026-12-17 20:13:40 D07: readings differ [('consensus', '21417'), ('llm', '21417'), ('tesseract', '2141')] -> 21417
-2026-12-17 20:13:40 D08: readings differ [('consensus', '16969'), ('llm', '16969'), ('tesseract', '16369')] -> 16969
-2026-12-17 20:13:40 D09: readings differ [('consensus', '90479'), ('llm', '90479'), ('tesseract', '3479')] -> 90479
-2026-12-17 20:13:40 D11: readings differ [('consensus', '46051'), ('llm', '46051'), ('tesseract', '651')] -> 46051
-2026-12-17 20:13:40 D12: readings differ [('consensus', '82241'), ('llm', '82241'), ('tesseract', '1')] -> 82241
-2026-12-17 20:13:40 direct extraction: readout+images=12, data=0, tooltip=0, script=0, text=0 -> readout+images
-2026-12-17 20:13:42 graded: 12/12 exact, best mark 1
-2026-12-17 20:13:42 EVENT [success] graded: Submitted 12 dates: 12/12 exact, best mark 1
-2026-12-17 20:13:43 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 20:15:55 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 20:15:55 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 20:15:57 full mark already recorded - nothing to do
-2026-12-17 20:15:57 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 20:18:12 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 20:18:13 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 20:18:15 full mark already recorded - nothing to do
-2026-12-17 20:18:15 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 20:19:58 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 20:19:59 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 20:20:02 full mark already recorded - nothing to do
-2026-12-17 20:20:02 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 20:26:01 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 20:26:01 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 20:26:04 full mark already recorded - nothing to do
-2026-12-17 20:26:04 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 20:27:35 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 20:27:35 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 20:27:38 full mark already recorded - nothing to do
-2026-12-17 20:27:38 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 20:29:19 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 20:29:19 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 20:29:23 full mark already recorded - nothing to do
-2026-12-17 20:29:23 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 20:31:13 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 20:31:13 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 20:31:16 full mark already recorded - nothing to do
-2026-12-17 20:31:16 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 20:33:27 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 20:33:27 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 20:33:31 full mark already recorded - nothing to do
-2026-12-17 20:33:31 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 20:35:07 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 20:35:07 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 20:35:10 full mark already recorded - nothing to do
-2026-12-17 20:35:10 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 20:36:38 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 20:36:38 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 20:36:41 full mark already recorded - nothing to do
-2026-12-17 20:36:41 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 20:38:59 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 20:38:59 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 20:39:02 full mark already recorded - nothing to do
-2026-12-17 20:39:02 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 20:40:58 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 20:40:58 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 20:41:02 full mark already recorded - nothing to do
-2026-12-17 20:41:02 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 20:47:19 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 20:47:19 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 20:47:22 full mark already recorded - nothing to do
-2026-12-17 20:47:22 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 20:49:40 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 20:49:40 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 20:49:43 full mark already recorded - nothing to do
-2026-12-17 20:49:43 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 20:51:38 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 20:51:38 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 20:51:41 full mark already recorded - nothing to do
-2026-12-17 20:51:41 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 20:53:03 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 20:53:03 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 20:53:06 full mark already recorded - nothing to do
-2026-12-17 20:53:06 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 20:55:52 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 20:55:52 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 20:55:55 full mark already recorded - nothing to do
-2026-12-17 20:55:55 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 20:58:41 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 20:58:41 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 20:58:45 full mark already recorded - nothing to do
-2026-12-17 20:58:45 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 21:01:06 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 21:01:06 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 21:01:09 full mark already recorded - nothing to do
-2026-12-17 21:01:09 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 21:03:34 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 21:03:34 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 21:03:37 full mark already recorded - nothing to do
-2026-12-17 21:03:37 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 21:06:07 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 21:06:07 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 21:06:10 full mark already recorded - nothing to do
-2026-12-17 21:06:10 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 21:08:15 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 21:08:15 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 21:08:18 full mark already recorded - nothing to do
-2026-12-17 21:08:18 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 21:11:16 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 21:11:16 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 21:11:19 full mark already recorded - nothing to do
-2026-12-17 21:11:19 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 21:13:08 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 21:13:08 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 21:13:11 full mark already recorded - nothing to do
-2026-12-17 21:13:11 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 21:16:27 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 21:16:27 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 21:16:30 full mark already recorded - nothing to do
-2026-12-17 21:16:30 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 21:18:24 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 21:18:24 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 21:18:27 full mark already recorded - nothing to do
-2026-12-17 21:18:27 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 21:20:36 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 21:20:36 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 21:20:38 full mark already recorded - nothing to do
-2026-12-17 21:20:38 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 21:22:04 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 21:22:05 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 21:22:08 full mark already recorded - nothing to do
-2026-12-17 21:22:08 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 21:24:08 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 21:24:08 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 21:24:11 full mark already recorded - nothing to do
-2026-12-17 21:24:11 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 21:25:47 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 21:25:47 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 21:25:50 full mark already recorded - nothing to do
-2026-12-17 21:25:50 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 21:28:27 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 21:28:27 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 21:28:30 full mark already recorded - nothing to do
-2026-12-17 21:28:30 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 21:30:30 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 21:30:31 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 21:30:33 full mark already recorded - nothing to do
-2026-12-17 21:30:33 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-17 21:32:14 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-17 21:32:14 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-17 21:32:17 full mark already recorded - nothing to do
-2026-12-17 21:32:17 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 20:14:24 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 20:14:24 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 20:14:27 full mark already recorded - nothing to do
+2026-12-17 20:14:27 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 20:16:34 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 20:16:34 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 20:16:37 full mark already recorded - nothing to do
+2026-12-17 20:16:37 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 20:18:59 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 20:19:00 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 20:19:02 full mark already recorded - nothing to do
+2026-12-17 20:19:02 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 20:23:59 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 20:24:00 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 20:24:03 full mark already recorded - nothing to do
+2026-12-17 20:24:03 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 20:26:47 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 20:26:47 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 20:26:50 full mark already recorded - nothing to do
+2026-12-17 20:26:50 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 20:28:35 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 20:28:35 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 20:28:38 full mark already recorded - nothing to do
+2026-12-17 20:28:38 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 20:30:04 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 20:30:04 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 20:30:07 full mark already recorded - nothing to do
+2026-12-17 20:30:07 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 20:32:33 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 20:32:34 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 20:32:37 full mark already recorded - nothing to do
+2026-12-17 20:32:37 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 20:34:18 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 20:34:19 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 20:34:22 full mark already recorded - nothing to do
+2026-12-17 20:34:22 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 20:35:45 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 20:35:45 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 20:35:49 full mark already recorded - nothing to do
+2026-12-17 20:35:49 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 20:37:46 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 20:37:46 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 20:37:49 full mark already recorded - nothing to do
+2026-12-17 20:37:49 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 20:39:45 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 20:39:45 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 20:39:48 full mark already recorded - nothing to do
+2026-12-17 20:39:48 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 20:46:13 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 20:46:13 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 20:46:17 full mark already recorded - nothing to do
+2026-12-17 20:46:17 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 20:48:16 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 20:48:16 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 20:48:19 full mark already recorded - nothing to do
+2026-12-17 20:48:19 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 20:50:44 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 20:50:45 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 20:50:47 full mark already recorded - nothing to do
+2026-12-17 20:50:47 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 20:52:16 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 20:52:17 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 20:52:21 full mark already recorded - nothing to do
+2026-12-17 20:52:21 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 20:54:33 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 20:54:33 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 20:54:35 full mark already recorded - nothing to do
+2026-12-17 20:54:35 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 20:57:05 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 20:57:05 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 20:57:08 full mark already recorded - nothing to do
+2026-12-17 20:57:08 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 21:00:10 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 21:00:10 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 21:00:13 full mark already recorded - nothing to do
+2026-12-17 21:00:13 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 21:02:13 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 21:02:13 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 21:02:15 full mark already recorded - nothing to do
+2026-12-17 21:02:15 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 21:04:46 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 21:04:46 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 21:04:49 full mark already recorded - nothing to do
+2026-12-17 21:04:49 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 21:07:14 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 21:07:14 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 21:07:17 full mark already recorded - nothing to do
+2026-12-17 21:07:17 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 21:09:40 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 21:09:40 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 21:09:43 full mark already recorded - nothing to do
+2026-12-17 21:09:43 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 21:12:16 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 21:12:16 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 21:12:19 full mark already recorded - nothing to do
+2026-12-17 21:12:19 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 21:15:02 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 21:15:02 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 21:15:05 full mark already recorded - nothing to do
+2026-12-17 21:15:05 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 21:17:22 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 21:17:22 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 21:17:25 full mark already recorded - nothing to do
+2026-12-17 21:17:25 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 21:19:24 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 21:19:24 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 21:19:27 full mark already recorded - nothing to do
+2026-12-17 21:19:27 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 21:21:23 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 21:21:24 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 21:21:26 full mark already recorded - nothing to do
+2026-12-17 21:21:26 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 21:23:19 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 21:23:19 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 21:23:22 full mark already recorded - nothing to do
+2026-12-17 21:23:22 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 21:25:08 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 21:25:08 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 21:25:11 full mark already recorded - nothing to do
+2026-12-17 21:25:11 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 21:26:56 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 21:26:56 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 21:26:59 full mark already recorded - nothing to do
+2026-12-17 21:26:59 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 21:29:35 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 21:29:35 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 21:29:38 full mark already recorded - nothing to do
+2026-12-17 21:29:38 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 21:31:29 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 21:31:29 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-17 21:31:32 full mark already recorded - nothing to do
+2026-12-17 21:31:32 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-17 21:32:55 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 21:32:55 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
