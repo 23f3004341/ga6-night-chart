@@ -620,3 +620,16 @@
 2026-12-17 20:12:35 no chart open
 2026-12-17 20:13:06 chart is OPEN (best so far 0, attempt 1/8)
 2026-12-17 20:13:06 EVENT [success] chart_open: Chart is OPEN — actions watcher is extracting and submitting now
+2026-12-17 20:13:40 digit images: 12; tesseract read 11, gemini read 12
+2026-12-17 20:13:40 D01: readings differ [('consensus', '99212'), ('llm', '99212'), ('tesseract', '5412')] -> 99212
+2026-12-17 20:13:40 D02: readings differ [('consensus', '34286'), ('llm', '34286'), ('tesseract', '4256')] -> 34286
+2026-12-17 20:13:40 D03: readings differ [('consensus', '25652'), ('llm', '25652'), ('tesseract', '2')] -> 25652
+2026-12-17 20:13:40 D04: readings differ [('consensus', '45187'), ('llm', '45187'), ('tesseract', '5157')] -> 45187
+2026-12-17 20:13:40 D05: readings differ [('consensus', '54423'), ('llm', '54423'), ('tesseract', '445')] -> 54423
+2026-12-17 20:13:40 D06: readings differ [('consensus', '24844'), ('llm', '24844'), ('tesseract', '24544')] -> 24844
+2026-12-17 20:13:40 D07: readings differ [('consensus', '21417'), ('llm', '21417'), ('tesseract', '2141')] -> 21417
+2026-12-17 20:13:40 D08: readings differ [('consensus', '16969'), ('llm', '16969'), ('tesseract', '16369')] -> 16969
+2026-12-17 20:13:40 D09: readings differ [('consensus', '90479'), ('llm', '90479'), ('tesseract', '3479')] -> 90479
+2026-12-17 20:13:40 D11: readings differ [('consensus', '46051'), ('llm', '46051'), ('tesseract', '651')] -> 46051
+2026-12-17 20:13:40 D12: readings differ [('consensus', '82241'), ('llm', '82241'), ('tesseract', '1')] -> 82241
+2026-12-17 20:13:40 direct extraction: readout+images=12, data=0, tooltip=0, script=0, text=0 -> readout+images
